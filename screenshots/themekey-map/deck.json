@@ -1,0 +1,118 @@
+{
+  "width": 1200,
+  "height": 760,
+  "spots": [
+    {
+      "n": 1,
+      "key": "TitleBarColor",
+      "x": 603,
+      "y": 16,
+      "area": 37860
+    },
+    {
+      "n": 2,
+      "key": "TitleBarTextColor",
+      "x": 1085,
+      "y": 14,
+      "area": 83
+    },
+    {
+      "n": 3,
+      "key": "SettingsMenuSelectedTextColor",
+      "x": 59,
+      "y": 85,
+      "area": 129
+    },
+    {
+      "n": 4,
+      "key": "SettingsMenuSelectedColor",
+      "x": 102,
+      "y": 88,
+      "area": 6208
+    },
+    {
+      "n": 5,
+      "key": "DialogButtonTextColor",
+      "x": 1112,
+      "y": 161,
+      "area": 172
+    },
+    {
+      "n": 6,
+      "key": "BorderColor",
+      "x": 1046,
+      "y": 170,
+      "area": 1056
+    },
+    {
+      "n": 7,
+      "key": "DialogButtonColor",
+      "x": 1103,
+      "y": 169,
+      "area": 4559
+    },
+    {
+      "n": 8,
+      "key": "BackgroundColor",
+      "x": 688,
+      "y": 246,
+      "area": 206469
+    },
+    {
+      "n": 9,
+      "key": "SettingsMenuTextColor",
+      "x": 82,
+      "y": 353,
+      "area": 599
+    },
+    {
+      "n": 10,
+      "key": "PrimaryTextColor",
+      "x": 324,
+      "y": 381,
+      "area": 3675
+    },
+    {
+      "n": 11,
+      "key": "SidebarColor",
+      "x": 100,
+      "y": 411,
+      "area": 131969
+    },
+    {
+      "n": 12,
+      "key": "SecondaryTextColor",
+      "x": 569,
+      "y": 411,
+      "area": 7450
+    },
+    {
+      "n": 13,
+      "key": "SidebarTextColor",
+      "x": 40,
+      "y": 437,
+      "area": 340
+    },
+    {
+      "n": 14,
+      "key": "InputBackgroundColor",
+      "x": 708,
+      "y": 449,
+      "area": 468684
+    },
+    {
+      "n": 15,
+      "key": "SidebarIconColor",
+      "x": 25,
+      "y": 460,
+      "area": 251
+    },
+    {
+      "n": 16,
+      "key": "AccentColor",
+      "x": 1126,
+      "y": 465,
+      "area": 2231
+    }
+  ]
+}

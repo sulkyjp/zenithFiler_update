@@ -1,0 +1,265 @@
+{
+  "width": 1280,
+  "height": 800,
+  "spots": [
+    {
+      "n": 1,
+      "key": "TitleBarTextColor",
+      "x": 1135,
+      "y": 22,
+      "area": 26
+    },
+    {
+      "n": 2,
+      "key": "TitleBarColor",
+      "x": 639,
+      "y": 28,
+      "area": 8932
+    },
+    {
+      "n": 3,
+      "key": "SecondaryTextColor",
+      "x": 516,
+      "y": 50,
+      "area": 1294
+    },
+    {
+      "n": 4,
+      "key": "OnePointDarkTextColor",
+      "x": 302,
+      "y": 78,
+      "area": 202
+    },
+    {
+      "n": 5,
+      "key": "FocusedPaneHeaderBackgroundColor",
+      "x": 775,
+      "y": 75,
+      "area": 67085
+    },
+    {
+      "n": 6,
+      "key": "IconForegroundColor",
+      "x": 520,
+      "y": 109,
+      "area": 396
+    },
+    {
+      "n": 7,
+      "key": "ToolbarSeparatorColor",
+      "x": 533,
+      "y": 105,
+      "area": 70
+    },
+    {
+      "n": 8,
+      "key": "SelectionColor",
+      "x": 646,
+      "y": 115,
+      "area": 2795
+    },
+    {
+      "n": 9,
+      "key": "SearchModeNormalBackgroundColor",
+      "x": 868,
+      "y": 106,
+      "area": 1199
+    },
+    {
+      "n": 10,
+      "key": "SearchModeNormalTextColor",
+      "x": 868,
+      "y": 107,
+      "area": 78
+    },
+    {
+      "n": 11,
+      "key": "NormalSearchBackgroundColor",
+      "x": 1083,
+      "y": 105,
+      "area": 8422
+    },
+    {
+      "n": 12,
+      "key": "AddressBarEditIconColor",
+      "x": 308,
+      "y": 139,
+      "area": 14
+    },
+    {
+      "n": 13,
+      "key": "AddressBarSeparatorColor",
+      "x": 436,
+      "y": 134,
+      "area": 40
+    },
+    {
+      "n": 14,
+      "key": "AddressBarTextColor",
+      "x": 510,
+      "y": 136,
+      "area": 54
+    },
+    {
+      "n": 15,
+      "key": "FavoriteStarColor",
+      "x": 1229,
+      "y": 135,
+      "area": 19
+    },
+    {
+      "n": 16,
+      "key": "AddressBarCopyIconColor",
+      "x": 1260,
+      "y": 135,
+      "area": 22
+    },
+    {
+      "n": 17,
+      "key": "BorderColor",
+      "x": 568,
+      "y": 152,
+      "area": 6701
+    },
+    {
+      "n": 18,
+      "key": "OnePointDarkColor",
+      "x": 678,
+      "y": 147,
+      "area": 30181
+    },
+    {
+      "n": 19,
+      "key": "FileListHeaderColor",
+      "x": 914,
+      "y": 162,
+      "area": 270
+    },
+    {
+      "n": 20,
+      "key": "NavItemSelectedTextColor",
+      "x": 74,
+      "y": 170,
+      "area": 584
+    },
+    {
+      "n": 21,
+      "key": "NavItemSelectedColor",
+      "x": 141,
+      "y": 222,
+      "area": 24775
+    },
+    {
+      "n": 22,
+      "key": "ListGridLineColor",
+      "x": 806,
+      "y": 233,
+      "area": 6215
+    },
+    {
+      "n": 23,
+      "key": "BrandNewBadgeColor",
+      "x": 429,
+      "y": 246,
+      "area": 35
+    },
+    {
+      "n": 24,
+      "key": "RecentItemColor",
+      "x": 963,
+      "y": 247,
+      "area": 870
+    },
+    {
+      "n": 25,
+      "key": "ListTextColor",
+      "x": 1058,
+      "y": 242,
+      "area": 929
+    },
+    {
+      "n": 26,
+      "key": "AccentColor",
+      "x": 21,
+      "y": 334,
+      "area": 117
+    },
+    {
+      "n": 27,
+      "key": "TreeLineColor",
+      "x": 21,
+      "y": 329,
+      "area": 123
+    },
+    {
+      "n": 28,
+      "key": "BackgroundColor",
+      "x": 280,
+      "y": 331,
+      "area": 23814
+    },
+    {
+      "n": 29,
+      "key": "NavItemTextColor",
+      "x": 63,
+      "y": 347,
+      "area": 127
+    },
+    {
+      "n": 30,
+      "key": "FocusedPaneBackgroundColor",
+      "x": 781,
+      "y": 470,
+      "area": 587526
+    },
+    {
+      "n": 31,
+      "key": "SidebarColor",
+      "x": 142,
+      "y": 480,
+      "area": 129783
+    },
+    {
+      "n": 32,
+      "key": "HeaderColor",
+      "x": 605,
+      "y": 786,
+      "area": 24588
+    },
+    {
+      "n": 33,
+      "key": "SelectionTextColor",
+      "x": 846,
+      "y": 780,
+      "area": 145
+    },
+    {
+      "n": 34,
+      "key": "PrimaryTextColor",
+      "x": 986,
+      "y": 780,
+      "area": 153
+    },
+    {
+      "n": 35,
+      "key": "ProBadgeTextColor",
+      "x": 1219,
+      "y": 788,
+      "area": 37
+    },
+    {
+      "n": 36,
+      "key": "ProBadgeColor",
+      "x": 1222,
+      "y": 785,
+      "area": 268
+    },
+    {
+      "n": 37,
+      "key": "WindowOuterBorderColor",
+      "x": 640,
+      "y": 798,
+      "area": 8218
+    }
+  ]
+}

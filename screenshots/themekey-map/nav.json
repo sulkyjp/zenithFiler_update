@@ -1,0 +1,97 @@
+{
+  "width": 280,
+  "height": 738,
+  "spots": [
+    {
+      "n": 1,
+      "key": "SelectionColor",
+      "x": 163,
+      "y": 53,
+      "area": 1185
+    },
+    {
+      "n": 2,
+      "key": "PrimaryTextColor",
+      "x": 238,
+      "y": 49,
+      "area": 55
+    },
+    {
+      "n": 3,
+      "key": "BackgroundColor",
+      "x": 137,
+      "y": 89,
+      "area": 18002
+    },
+    {
+      "n": 4,
+      "key": "NavItemSelectedTextColor",
+      "x": 74,
+      "y": 138,
+      "area": 583
+    },
+    {
+      "n": 5,
+      "key": "NavItemSelectedColor",
+      "x": 141,
+      "y": 190,
+      "area": 24775
+    },
+    {
+      "n": 6,
+      "key": "OnePointDarkTextColor",
+      "x": 67,
+      "y": 261,
+      "area": 70
+    },
+    {
+      "n": 7,
+      "key": "OnePointDarkColor",
+      "x": 146,
+      "y": 259,
+      "area": 3855
+    },
+    {
+      "n": 8,
+      "key": "AccentColor",
+      "x": 21,
+      "y": 302,
+      "area": 117
+    },
+    {
+      "n": 9,
+      "key": "TreeLineColor",
+      "x": 21,
+      "y": 297,
+      "area": 123
+    },
+    {
+      "n": 10,
+      "key": "BorderColor",
+      "x": 279,
+      "y": 305,
+      "area": 2410
+    },
+    {
+      "n": 11,
+      "key": "NavItemTextColor",
+      "x": 63,
+      "y": 315,
+      "area": 127
+    },
+    {
+      "n": 12,
+      "key": "SecondaryTextColor",
+      "x": 80,
+      "y": 330,
+      "area": 385
+    },
+    {
+      "n": 13,
+      "key": "SidebarColor",
+      "x": 140,
+      "y": 448,
+      "area": 131133
+    }
+  ]
+}
